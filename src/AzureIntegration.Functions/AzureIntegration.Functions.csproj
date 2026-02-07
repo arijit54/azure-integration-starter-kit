@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\AzureIntegration.Core\AzureIntegration.Core.csproj" />
+    <ProjectReference Include="..\AzureIntegration.Infrastructure\AzureIntegration.Infrastructure.csproj" />
+    <ProjectReference Include="..\AzureIntegration.Orchestration\AzureIntegration.Orchestration.csproj" />
+    <ProjectReference Include="..\AzureIntegration.Adapters\AzureIntegration.Adapters.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

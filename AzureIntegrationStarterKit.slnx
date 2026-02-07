@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AzureIntegration.Adapters/AzureIntegration.Adapters.csproj" />
+    <Project Path="src/AzureIntegration.Core/AzureIntegration.Core.csproj" />
+    <Project Path="src/AzureIntegration.Functions/AzureIntegration.Functions.csproj" />
+    <Project Path="src/AzureIntegration.Infrastructure/AzureIntegration.Infrastructure.csproj" />
+    <Project Path="src/AzureIntegration.Orchestration/AzureIntegration.Orchestration.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,15 @@
+## macOS
+.DS_Store
+
+## .NET
+bin/
+obj/
+
+## VS Code
+.vscode/
+
+## Azure Functions
+local.settings.json
+
+## Logs
+*.log
